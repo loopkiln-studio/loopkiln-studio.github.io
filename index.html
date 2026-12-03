@@ -34,6 +34,7 @@ h2{font-size:30px;letter-spacing:-.02em;margin-bottom:28px}
 .card h3{font-size:18px;margin-bottom:8px}.card p{color:var(--mut);font-size:15px}
 .num{color:var(--acc);font-weight:800;font-size:14px;margin-bottom:10px}
 .ph{aspect-ratio:9/16;background:repeating-linear-gradient(45deg,#17171a,#17171a 12px,#1c1c20 12px,#1c1c20 24px);border:1px dashed var(--line);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:13px;text-align:center;padding:16px}
+.piece{max-width:340px}.piece video{width:100%;aspect-ratio:9/16;border-radius:14px;background:var(--card);display:block}.piece figcaption{color:var(--mut);font-size:14px;margin-top:10px}.piece b{color:var(--fg)}
 .note{color:var(--mut);font-size:14px;margin-top:16px}
 footer{padding:40px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 </style>
@@ -61,11 +62,12 @@ footer{padding:40px 0;color:var(--mut);font-size:14px;border-top:1px solid var(-
 <section id="work">
 <h2>Work</h2>
 <div class="grid">
-<div class="ph">Concept ad #1<br>coming soon</div>
-<div class="ph">Concept ad #2<br>coming soon</div>
-<div class="ph">Concept ad #3<br>coming soon</div>
+<figure class="piece">
+<video controls playsinline preload="none" poster="ora.jpg" src="ora.mp4"></video>
+<figcaption><b>Ora Coffee</b>: 30-second brand film. Concept piece.</figcaption>
+</figure>
 </div>
-<p class="note">Concept pieces are self-initiated spec work, not paid client campaigns. Case studies with real results will appear here as pilots complete.</p>
+<p class="note">Concept pieces are self-initiated spec work for fictional brands, made with AI-generated footage.</p>
 </section>
 
 <section id="contact">
